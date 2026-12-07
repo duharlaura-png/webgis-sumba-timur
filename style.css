@@ -1,0 +1,107 @@
+
+/* ---------- Pengaturan halaman ---------- */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- Panel bagian atas ---------- */
+#panel {
+  padding: 8px 12px;
+  background: #203f63;
+  color: white;
+  border-bottom: 2px solid #17324f;
+  z-index: 1000;
+  flex-shrink: 0;
+}
+
+.baris-panel {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#panel h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+#pilihKecamatan {
+  padding: 3px;
+  font-size: 13px;
+}
+
+#ringkasan {
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+/* ---------- Area peta ---------- */
+#map {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+/* ---------- Pesan galat ---------- */
+#pesan {
+  padding: 10px;
+  margin: 8px;
+  color: #842029;
+  background: #f8d7da;
+  border: 1px solid #f5c2c7;
+  border-radius: 4px;
+}
+
+/* ---------- Legenda ---------- */
+.legenda {
+  padding: 10px 12px;
+  background: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  line-height: 1.7;
+  font-size: 12px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+.kotak {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  border: 1px solid #888888;
+  vertical-align: middle;
+}
+
+/* ---------- Label kecamatan ---------- */
+.leaflet-tooltip.label-kecamatan {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #333333;
+  font-weight: bold;
+  text-shadow:
+    -1px -1px 2px #ffffff,
+     1px -1px 2px #ffffff,
+    -1px  1px 2px #ffffff,
+     1px  1px 2px #ffffff;
+}
+
+.leaflet-tooltip.label-kecamatan::before {
+  display: none;
+}
